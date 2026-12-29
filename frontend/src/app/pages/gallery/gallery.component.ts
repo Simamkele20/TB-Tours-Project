@@ -96,7 +96,10 @@ export class GalleryPageComponent implements OnInit {
   });
 
   ngOnInit() {
+    // Scroll to top on page load
     if (typeof window !== 'undefined') {
+      window.scrollTo(0, 0);
+      
       window.addEventListener('keydown', (e) => {
         if (!this.selectedImage()) return;
         if (e.key === 'ArrowLeft') this.previousImage();
