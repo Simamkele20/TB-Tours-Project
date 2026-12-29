@@ -40,7 +40,7 @@ import { finalize } from "rxjs";
           </div>
           <figure class="about-image">
             <img
-              src="/images/About TB TOURS.jpg"
+              src="/images/about-story-image.jpg"
               alt="TB Tours about section image"
               loading="lazy" />
           </figure>
@@ -162,15 +162,15 @@ import { finalize } from "rxjs";
 
         <div class="partners-grid">
           <div class="partner-card" *ngFor="let partner of partners()">
-            <div class="partner-logo-wrapper">
+            <a [href]="partner.url || '#'" target="_blank" rel="noopener noreferrer" class="partner-logo-wrapper">
               <img [src]="partner.logo" [alt]="partner.name" class="partner-logo" loading="lazy" />
-            </div>
+            </a>
           </div>
-          <!-- TourHQ Banner -->
+          <!-- Tourist Friendly Badge -->
           <div class="partner-card">
-            <div class="partner-logo-wrapper tourhq-banner-container d-flex">
-              <div id="thq_banner" data-banner-id="10" style="display:inline-block;"></div>
-            </div>
+            <a href="https://tourist.com/p/56333?s=website" target="_blank" rel="noopener" class="partner-logo-wrapper tourist-friendly-badge">
+              <img src="https://partners.tourist.com/badge/56333.svg?variant=award&theme=light&msg=discount&lang=en&v=2" width="132" height="156" alt="Tourist Friendly – up to 20% off with Tourist Card" style="border:0;width:132px;max-width:100%;height:auto" />
+            </a>
           </div>
         </div>
 

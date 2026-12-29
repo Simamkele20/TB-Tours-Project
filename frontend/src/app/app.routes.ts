@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 import { HomePageComponent } from './pages/home/home.component';
 import { AboutStoryPageComponent } from './pages/about/about-story.component';
+import { GalleryPageComponent } from './pages/gallery/gallery.component';
 import { DestinationDetailComponent } from './pages/destinations/destinations-detail.component';
 import { ContactPageComponent } from './pages/contact/contact.component';
 import { ToursPageComponent } from './pages/tours/tours.component';
@@ -24,6 +25,7 @@ import { canActivateAdmin } from './guards/admin.guard';
 export const routes: Routes = [
   { path: '', component: HomePageComponent },
   { path: 'story', component: AboutStoryPageComponent },
+  { path: 'gallery', component: GalleryPageComponent },
   { path: 'plan', component: PlanComponent },
   { path: 'plan-booking', component: PlanBookingComponent },
   { path: 'tours', component: ToursPageComponent },

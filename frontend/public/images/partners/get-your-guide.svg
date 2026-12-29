@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <style>
+      .rounded-square { rx: 24; ry: 24; }
+      .text-large { font-size: 32px; font-weight: bold; text-anchor: middle; }
+      .text-small { font-size: 12px; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect class="rounded-square" width="200" height="200" fill="#FF5722" />
+  <text class="text-large" x="100" y="90" fill="white">GET YOUR</text>
+  <text class="text-large" x="100" y="130" fill="white">GUIDE</text>
+</svg>

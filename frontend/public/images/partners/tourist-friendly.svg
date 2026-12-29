@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    <style>
+      .rounded-square { rx: 24; ry: 24; }
+      .text-main { font-size: 36px; font-weight: bold; text-anchor: middle; }
+      .text-small { font-size: 10px; text-anchor: middle; }
+      .text-white { fill: white; }
+    </style>
+  </defs>
+  <rect class="rounded-square" width="200" height="200" fill="#1ABC9C" />
+  <text class="text-main text-white" x="100" y="90">TOURIST</text>
+  <text class="text-main text-white" x="100" y="140">FRIENDLY</text>
+  <text class="text-small text-white" x="100" y="165">SCAN FOR DEALS</text>
+  <!-- QR Code placeholder -->
+  <rect x="130" y="175" width="40" height="40" fill="white" />
+  <circle cx="145" cy="195" r="12" fill="#1ABC9C" />
+</svg>
