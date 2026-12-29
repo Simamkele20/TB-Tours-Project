@@ -79,6 +79,11 @@ export const SITE_CONTENT: Record<string, PageContent> = {
       {
         name: "Tourism Partner",
         logo: "/images/Partner 3.jpg"
+      },
+      {
+        name: "tourHQ",
+        logo: "/images/partners/tourhq.svg",
+        url: "https://tourhq.com"
       }
     ],
     sectionTitle: "Travel your way.",
